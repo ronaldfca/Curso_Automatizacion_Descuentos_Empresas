@@ -10,7 +10,7 @@ const NIVELES = ['aprueba analista', 'aprueba jefatura', 'aprueba gerencia', 're
 
 function aplicarPolitica(d) {
   const numero = (v) => {
-    const t = String(v ?? '').trim().replace('%', '').replace(',', '.');
+    const t = String(v ?? '').trim().replace('%', '').replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.');
     return /^\d+(\.\d+)?$/.test(t) ? Number(t) : null;
   };
   const tipo = String(d.tipo_cliente ?? '').toLowerCase();

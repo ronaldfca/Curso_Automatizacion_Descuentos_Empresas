@@ -1,6 +1,39 @@
 # Resultados de la prueba
 
-Estado: **[PENDIENTE]**. Todavía no se ha corrido.
+## Resultado
+
+| Versión del prompt | Modelo | Fecha | Aciertos | Falló en | Por qué |
+| --- | --- | --- | --- | --- | --- |
+| 1 (pregunta simple) | gemini-3.5-flash-lite | 06-12-2026 | 18 / 20 | C05, C17 | No dividió el volumen anual por 12; tomó 300 envíos aunque el correo se contradice |
+| 2 (reglas y formato fijo) | gemini-3.5-flash-lite | 06-12-2026 | **20 / 20** | — | — |
+| 2 (repetición, sin cambios) | gemini-3.5-flash-lite | 06-12-2026 | 19 / 20 | C18 | Con dos clientes en el correo, dijo que el volumen no se indicaba |
+
+**Umbral:** 18 de 20 y ningún dato inventado. La versión 2 lo pasa las dos veces. Unos 0,8 segundos por correo.
+
+**Lo que enseñó repetirla:** con el mismo prompt, los mismos casos y temperatura 0, el resultado cambió. La falla fue prudente (la regla devuelve la solicitud al ejecutivo en vez de aprobarla), pero obliga a medir más de una vez.
+
+La versión 1 también alcanza 18, pero responde en texto libre y la regla no puede leerlo: no sirve para el flujo. Además falla justo donde se decide mal un tope (el volumen).
+
+## Cómo leer este resultado
+
+- Los correos y el prompt los redactó el mismo asistente de IA, así que el prompt ya contempla esas trampas. **Con correos reales es esperable que acierte menos.**
+- Las respuestas correctas las escribió una persona antes de correr la IA. En 7 celdas no había seguido la regla de etiquetado (vacías, rango, plazo en años, contradicción); se ajustaron a la regla antes de correr.
+- La versión 1 se revisó a mano por contenido: vale «entre 400 y 600» como ambiguo. La versión 2 se compara automáticamente.
+- Ningún caso se usó para ajustar el prompt.
+- Se corrió llamando directamente al modelo (`eval/evaluar.ps1`). El flujo de n8n todavía no se ha ejecutado.
+
+## Qué decidió la regla con lo que leyó la IA (versión 2)
+
+| Resultado | Casos |
+| --- | --- |
+| Aprueba analista | C01, C09, C11, C13, C18, C20 |
+| Aprueba jefatura | C02, C04, C14 |
+| Aprueba gerencia | C05 |
+| Rechazar | C10, C16 |
+| Devolver al ejecutivo | C03, C07, C08, C12, C17, C19 |
+| Fuera de alcance (cliente actual) | C06, C15 |
+
+Al probar la regla apareció un error posible: leía «1.500» como 1,5. Se corrigió en `n8n/regla.js`.
 
 ## Regla de etiquetado (fijada antes de correr la IA)
 
@@ -9,15 +42,6 @@ Estado: **[PENDIENTE]**. Todavía no se ha corrido.
 - Volumen: envíos por mes; un total anual se divide por 12.
 - Plazo: en meses.
 - Dato ausente: «no se indica». Rango o contradicción: «ambiguo».
-- Un caso acierta solo si coinciden los cuatro campos: tipo de cliente, descuento, volumen y plazo.
+- Un caso acierta solo si coinciden los cuatro campos.
 
-## Umbral (fijado antes de medir)
-
-Al menos 18 de 20 casos correctos **y** ningún dato inventado.
-
-## Resultado
-
-| Versión del prompt | Modelo | Fecha | Aciertos | Falló en | Por qué |
-| --- | --- | --- | --- | --- | --- |
-| 1 | [PENDIENTE] | | / 20 | | |
-| 2 | [PENDIENTE] | | / 20 | | |
+Respuestas completas: `eval/respuestas-modelo.json` y `eval/respuestas-repeticion.json`. Detalle por caso: `eval/hoja-de-prueba.csv`.

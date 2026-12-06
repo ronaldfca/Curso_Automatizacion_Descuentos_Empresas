@@ -1,21 +1,21 @@
 ﻿id;correcto_tipo_cliente;correcto_descuento_pct;correcto_envios_mensuales;correcto_plazo_meses;respuesta_v1;coincide_v1;respuesta_v2;coincide_v2
-C01;;;;;;;;
-C02;;;;;;;;
-C03;;;;;;;;
-C04;;;;;;;;
-C05;;;;;;;;
-C06;;;;;;;;
-C07;;;;;;;;
-C08;;;;;;;;
-C09;;;;;;;;
-C10;;;;;;;;
-C11;;;;;;;;
-C12;;;;;;;;
-C13;;;;;;;;
-C14;;;;;;;;
-C15;;;;;;;;
-C16;;;;;;;;
-C17;;;;;;;;
-C18;;;;;;;;
-C19;;;;;;;;
-C20;;;;;;;;
+C01;nuevo;7;800;3;nuevo, 7, 800, 3;sí;nuevo, 7, 800, 3;sí
+C02;nuevo;12;300;3;nuevo, 12, 300, 3;sí;nuevo, 12, 300, 3;sí
+C03;no se indica;10;700;3;no se especifica, 10, 700, 3;sí;no se indica, 10, 700, 3;sí
+C04;nuevo;11;1500;4;nuevo, 11, 1500, 4;sí;nuevo, 11, 1500, 4;sí
+C05;nuevo;19;1500;6;nuevo, 19, 18000 al año, 6;no;nuevo, 19, 1500, 6;sí
+C06;actual;7;600;3;actual, 7, 600, 3;sí;actual, 7, 600, 3;sí
+C07;nuevo;5;ambiguo;2;nuevo, 5, entre 400 y 600, 2;sí;nuevo, 5, ambiguo, 2;sí
+C08;nuevo;no se indica;2500;12;nuevo, sin cifra, 2500, un año;sí;nuevo, no se indica, 2500, 12;sí
+C09;nuevo;10;900;3;nuevo, 10, 900, 3;sí;nuevo, 10, 900, 3;sí
+C10;nuevo;25;200;12;nuevo, 25, 200, 12;sí;nuevo, 25, 200, 12;sí
+C11;nuevo;16;2500;3;nuevo, 16, 2500, 3;sí;nuevo, 16, 2500, 3;sí
+C12;nuevo;8;1000;no se indica;nuevo, 8, 1000, no menciona;sí;nuevo, 8, 1000, no se indica;sí
+C13;nuevo;10;3000;3;nuevo, 10, 3000, 3;sí;nuevo, 10, 3000, 3;sí
+C14;nuevo;15;1200;6;nuevo, 15, 1200, 6;sí;nuevo, 15, 1200, 6;sí
+C15;actual;12;900;6;actual, 12, 900, 6;sí;actual, 12, 900, 6;sí
+C16;nuevo;9;700;18;nuevo, 9, 700, 18;sí;nuevo, 9, 700, 18;sí
+C17;nuevo;7;ambiguo;3;nuevo, 7, 300 (menciona 900), 3;no;nuevo, 7, ambiguo, 3;sí
+C18;nuevo;6;400;2;nuevo, 6, 400, 2;sí;nuevo, 6, 400, 2;sí
+C19;nuevo;11;1800;ambiguo;nuevo, 11, 1800, 3 a 6;sí;nuevo, 11, 1800, ambiguo;sí
+C20;nuevo;9;650;3;nuevo, 9, 650, 3;sí;nuevo, 9, 650, 3;sí

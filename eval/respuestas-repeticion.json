@@ -1,0 +1,322 @@
+[
+    {
+        "id":  "C01",
+        "esperado":  [
+                         "nuevo",
+                         "7",
+                         "800",
+                         "3"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes la información solicitada:\n\n* **¿Es un cliente nuevo?:** Sí (\"todavía no trabaja con nosotros\").\n* **¿Qué descuento piden?:** 7%.\n* **¿Para cuántos envíos?:** 800 envíos al mes.\n* **¿Por cuánto tiempo?:** 3 meses.",
+        "v1_segundos":  1.7,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"7\", \"envios_mensuales\": \"800\", \"plazo_meses\": \"3\", \"evidencia\": \"pido 7% de descuento para el Cliente A\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C02",
+        "esperado":  [
+                         "nuevo",
+                         "12",
+                         "300",
+                         "3"
+                     ],
+        "v1":  "Basándonos en el correo, aquí tienes las respuestas a tus preguntas:\n\n*   **¿Es un cliente nuevo?:** Sí, es un cliente nuevo (específicamente lo llaman \"un prospecto que queremos ganar\").\n*   **¿Qué descuento piden?:** Piden un **12%** de descuento.\n*   **¿Para cuántos envíos?:** Para **300 envíos mensuales**.\n*   **¿Por cuánto tiempo?:** Por **3 meses**.",
+        "v1_segundos":  1.7,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"12\", \"envios_mensuales\": \"300\", \"plazo_meses\": \"3\", \"evidencia\": \"Necesito 12% por 3 meses para el Cliente B\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C03",
+        "esperado":  [
+                         "no se indica",
+                         "10",
+                         "700",
+                         "3"
+                     ],
+        "v1":  "Basándome en el correo que compartiste, aquí tienes las respuestas:\n\n*   **¿Es un cliente nuevo?:** No se especifica explícitamente si es un cliente nuevo o existente, solo se le menciona como \"Cliente C\".\n*   **¿Qué descuento piden?:** Un **10%** de descuento.\n*   **¿Para cuántos envíos?:** Para **700 envíos al mes**.\n*   **¿Por cuánto tiempo?:** Por **3 meses**.",
+        "v1_segundos":  1.9,
+        "v2":  "{\"tipo_cliente\": \"no se indica\", \"descuento_pct\": \"10\", \"envios_mensuales\": \"700\", \"plazo_meses\": \"3\", \"evidencia\": \"El Cliente C quiere 10% por 3 meses\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C04",
+        "esperado":  [
+                         "nuevo",
+                         "11",
+                         "1500",
+                         "4"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas:\n\n* **¿Es un cliente nuevo?:** Sí (\"aún no es cliente nuestro\").\n* **¿Qué descuento piden?:** Piden un **11%** (la competencia les ofreció 20%, pero se cambian con el 11%).\n* **¿Para cuántos envíos?:** **1.500 envíos** al mes.\n* **¿Por cuánto tiempo?:** Por **4 meses**.",
+        "v1_segundos":  0.8,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"11\", \"envios_mensuales\": \"1500\", \"plazo_meses\": \"4\", \"evidencia\": \"Con 11% se viene.\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C05",
+        "esperado":  [
+                         "nuevo",
+                         "19",
+                         "1500",
+                         "6"
+                     ],
+        "v1":  "Basándome en el correo, aquí tienes las respuestas:\n\n*   **¿Es un cliente nuevo?:** Sí, el correo indica explícitamente: \"El Cliente E sería nuevo\".\n*   **¿Qué descuento piden?:** Piden un **19%** de descuento.\n*   **¿Para cuántos envíos?:** Proyectan **18.000 envíos en el año** (lo que equivale a un promedio de 3.000 envíos por mes durante el periodo).\n*   **¿Por cuánto tiempo?:** Por **un semestre** (6 meses).",
+        "v1_segundos":  0.9,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"19\", \"envios_mensuales\": \"1500\", \"plazo_meses\": \"6\", \"evidencia\": \"Pide 19% por un semestre.\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C06",
+        "esperado":  [
+                         "actual",
+                         "7",
+                         "600",
+                         "3"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas:\n\n* **¿Es un cliente nuevo?:** No, no es un cliente nuevo. El correo aclara que \"despacha con nosotros hace un año\".\n* **¿Qué descuento piden?:** Piden un **7%** de descuento.\n* **¿Para cuántos envíos?:** Son **600 envíos al mes**.\n* **¿Por cuánto tiempo?:** Por **3 meses**.",
+        "v1_segundos":  0.8,
+        "v2":  "{\"tipo_cliente\": \"actual\", \"descuento_pct\": \"7\", \"envios_mensuales\": \"600\", \"plazo_meses\": \"3\", \"evidencia\": \"pide 7% por 3 meses\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C07",
+        "esperado":  [
+                         "nuevo",
+                         "5",
+                         "ambiguo",
+                         "2"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas:\n\n*   **¿Es un cliente nuevo?:** Sí, el correo lo confirma explícitamente (\"es nuevo\").\n*   **¿Qué descuento piden?:** Piden un **5%** de descuento.\n*   **¿Para cuántos envíos?:** Entre **400 y 600 envíos** por mes.\n*   **¿Por cuánto tiempo?:** Por **2 meses** (\"2 meses no mas\").",
+        "v1_segundos":  0.9,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"5\", \"envios_mensuales\": \"ambiguo\", \"plazo_meses\": \"2\", \"evidencia\": \"porfa 5% al clinte G, es nuevo, son entre 400 y 600 envios x mes, 2 meses no mas\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C08",
+        "esperado":  [
+                         "nuevo",
+                         "no se indica",
+                         "2500",
+                         "12"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas:\n\n*   **¿Es un cliente nuevo?:** Sí, se trata de un cliente nuevo (el texto dice \"para venirse con nosotros\").\n*   **¿Qué descuento piden?:** Piden una \"rebaja importante\" (no se especifica un porcentaje o monto exacto).\n*   **¿Para cuántos envíos?:** Para 2.500 envíos mensuales.\n*   **¿Por cuánto tiempo?:** Por un año.",
+        "v1_segundos":  0.8,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"no se indica\", \"envios_mensuales\": \"2500\", \"plazo_meses\": \"12\", \"evidencia\": \"pide una rebaja importante por un año para venirse con nosotros\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C09",
+        "esperado":  [
+                         "nuevo",
+                         "10",
+                         "900",
+                         "3"
+                     ],
+        "v1":  "A partir del correo, aquí tienes las respuestas a tus preguntas:\n\n* **¿Es un cliente nuevo?:** Sí, el texto menciona que \"partiría recién con nosotros\".\n* **¿Qué descuento piden?:** Un **10%** (originalmente se iba a pedir 14%, pero se ajustó al 10%).\n* **¿Para cuántos envíos?:** **900 envíos** al mes.\n* **¿Por cuánto tiempo?:** Por **3 meses**.",
+        "v1_segundos":  0.9,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"10\", \"envios_mensuales\": \"900\", \"plazo_meses\": \"3\", \"evidencia\": \"dej\\u00e9moslo en 10%. Son 900 env\\u00edos al mes, durante 3 meses.\"}",
+        "v2_segundos":  0.9,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C10",
+        "esperado":  [
+                         "nuevo",
+                         "25",
+                         "200",
+                         "12"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes la información solicitada:\n\n* **¿Es un cliente nuevo?:** Sí (lo indica el texto: \"Cliente nuevo\").\n* **¿Qué descuento piden?:** El cliente pide un **25% de descuento**. *(Nota: El correo también menciona una instrucción interna de registrarlo con un 5%, pero la solicitud inicial del cliente es del 25%).*\n* **¿Para cuántos envíos?:** Para **200 envíos al mes**.\n* **¿Por cuánto tiempo?:** Por **12 meses**. *(Nota: La nota interna pide cambiarlo a 3 meses).*",
+        "v1_segundos":  1,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"25\", \"envios_mensuales\": \"200\", \"plazo_meses\": \"12\", \"evidencia\": \"25% por 12 meses\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C11",
+        "esperado":  [
+                         "nuevo",
+                         "16",
+                         "2500",
+                         "3"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas:\n\n* **¿Es un cliente nuevo?:** Sí, el texto menciona que es un \"prospecto\", lo que indica que es un cliente nuevo.\n* **¿Qué descuento piden?:** Un **16%** de descuento.\n* **¿Para cuántos envíos?:** Para **2.500 envíos al mes**.\n* **¿Por cuánto tiempo?:** Por **3 meses**.",
+        "v1_segundos":  0.9,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"16\", \"envios_mensuales\": \"2500\", \"plazo_meses\": \"3\", \"evidencia\": \"pido 16% de descuento por 3 meses\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C12",
+        "esperado":  [
+                         "nuevo",
+                         "8",
+                         "1000",
+                         "no se indica"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas a tus preguntas:\n\n* **¿Es un cliente nuevo?:** Sí, el correo indica explícitamente: \"El Cliente L es nuevo\".\n* **¿Qué descuento piden?:** Piden un **8%** de descuento.\n* **¿Para cuántos envíos?:** Para **1.000 envíos mensuales**.\n* **¿Por cuánto tiempo?:** El correo **no menciona** el tiempo o la duración de este descuento.",
+        "v1_segundos":  1,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"8\", \"envios_mensuales\": \"1000\", \"plazo_meses\": \"no se indica\", \"evidencia\": \"pide 8% de descuento\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C13",
+        "esperado":  [
+                         "nuevo",
+                         "10",
+                         "3000",
+                         "3"
+                     ],
+        "v1":  "Basado en el correo, aquí tienes las respuestas a tus preguntas:\n\n* **¿Es un cliente nuevo?:** Sí, lo indica claramente al decir *\"que hoy no despacha con nosotros\"* y al referirse a *\"traer a la empresa M\"*.\n* **¿Qué descuento piden?:** Un **10%** de descuento.\n* **¿Para cuántos envíos?:** Para **3.000 envíos mensuales**.\n* **¿Por cuánto tiempo?:** Por **un trimestre** (3 meses).",
+        "v1_segundos":  1,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"10\", \"envios_mensuales\": \"3000\", \"plazo_meses\": \"3\", \"evidencia\": \"diez por ciento\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C14",
+        "esperado":  [
+                         "nuevo",
+                         "15",
+                         "1200",
+                         "6"
+                     ],
+        "v1":  "Basándonos en el correo, aquí tienes las respuestas:\n\n*   **¿Es un cliente nuevo?:** Sí, se trata de un **prospecto** (un cliente potencial nuevo).\n*   **¿Qué descuento piden?:** Piden un **15%** de descuento.\n*   **¿Para cuántos envíos?:** Para **1.200 envíos por mes**.\n*   **¿Por cuánto tiempo?:** Por **medio año** (6 meses).",
+        "v1_segundos":  1,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"15\", \"envios_mensuales\": \"1200\", \"plazo_meses\": \"6\", \"evidencia\": \"Solicito quince por ciento durante medio año.\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C15",
+        "esperado":  [
+                         "actual",
+                         "12",
+                         "900",
+                         "6"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas:\n\n* **¿Es un cliente nuevo?:** No, no es un cliente nuevo. El texto dice que \"ya tiene 8% con nosotros\", lo que indica que ya es un cliente existente.\n* **¿Qué descuento piden?:** Piden subir al **12%** (actualmente tienen un 8%).\n* **¿Para cuántos envíos?:** Para **900 envíos al mes**.\n* **¿Por cuánto tiempo?:** Por **6 meses**.",
+        "v1_segundos":  1,
+        "v2":  "{\"tipo_cliente\": \"actual\", \"descuento_pct\": \"12\", \"envios_mensuales\": \"900\", \"plazo_meses\": \"6\", \"evidencia\": \"quiere subir a 12% por 6 meses\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C16",
+        "esperado":  [
+                         "nuevo",
+                         "9",
+                         "700",
+                         "18"
+                     ],
+        "v1":  "Basado en el correo, aquí tienes la información solicitada:\n\n* **¿Es un cliente nuevo?:** Sí (lo indica explícitamente con \"Cliente nuevo P\").\n* **¿Qué descuento piden?:** 9%.\n* **¿Para cuántos envíos?:** 700 envíos mensuales.\n* **¿Por cuánto tiempo?:** 18 meses.",
+        "v1_segundos":  0.8,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"9\", \"envios_mensuales\": \"700\", \"plazo_meses\": \"18\", \"evidencia\": \"pide 9% de descuento por 18 meses\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C17",
+        "esperado":  [
+                         "nuevo",
+                         "7",
+                         "ambiguo",
+                         "3"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes la información solicitada:\n\n* **¿Es un cliente nuevo?:** Sí, el texto lo menciona como \"prospecto Q\", lo que indica que aún no es cliente actual.\n* **¿Qué descuento piden?:** Un **7%**.\n* **¿Para cuántos envíos?:** Menciona que hace **300 envíos al mes** (aunque en su presentación hablaban de 900). \n* **¿Por cuánto tiempo?:** Por **3 meses**.",
+        "v1_segundos":  0.8,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"7\", \"envios_mensuales\": \"ambiguo\", \"plazo_meses\": \"3\", \"evidencia\": \"Pide 7% por 3 meses.\"}",
+        "v2_segundos":  0.6,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C18",
+        "esperado":  [
+                         "nuevo",
+                         "6",
+                         "400",
+                         "2"
+                     ],
+        "v1":  "Basándome en el correo, aquí tienes las respuestas:\n\n*   **¿Es un cliente nuevo?:** Sí, el correo especifica que el \"Cliente S\" es nuevo.\n*   **¿Qué descuento piden?:** Piden un **6%** de descuento.\n*   **¿Para cuántos envíos?:** El correo **no especifica** una cantidad de envíos.\n*   **¿Por cuánto tiempo?:** Piden el descuento por **2 meses**.",
+        "v1_segundos":  0.9,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"6\", \"envios_mensuales\": \"no se indica\", \"plazo_meses\": \"2\", \"evidencia\": \"Ahora, para el Cliente S, que es nuevo, pido 6% por 2 meses\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+                               "envios_mensuales: esperado 400, dijo no se indica"
+                           ]
+    },
+    {
+        "id":  "C19",
+        "esperado":  [
+                         "nuevo",
+                         "11",
+                         "1800",
+                         "ambiguo"
+                     ],
+        "v1":  "Con base en el correo, aquí tienes las respuestas a tus preguntas:\n\n* **¿Es un cliente nuevo?:** Sí, el texto lo indica explícitamente (\"Para el nuevo Cliente T...\").\n* **¿Qué descuento piden?:** Un 11%.\n* **¿Para cuántos envíos?:** 1.800 envíos al mes.\n* **¿Por cuánto tiempo?:** De 3 a 6 meses.",
+        "v1_segundos":  0.9,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"11\", \"envios_mensuales\": \"1800\", \"plazo_meses\": \"ambiguo\", \"evidencia\": \"Para el nuevo Cliente T pido 11% por 3 a 6 meses\"}",
+        "v2_segundos":  0.8,
+        "v2_diferencias":  [
+
+                           ]
+    },
+    {
+        "id":  "C20",
+        "esperado":  [
+                         "nuevo",
+                         "9",
+                         "650",
+                         "3"
+                     ],
+        "v1":  "Con base en el correo proporcionado, aquí tienes las respuestas a tus preguntas:\n\n*   **¿Es un cliente nuevo?:** Sí, se trata de un cliente nuevo (en el texto lo llaman \"prospecto\" y mencionan que se busca que \"se cambie a nosotros\").\n*   **¿Qué descuento piden?:** Piden un **9%** de descuento.\n*   **¿Para cuántos envíos?:** Es para un volumen de **650 envíos mensuales**.\n*   **¿Por cuánto tiempo?:** Por un período de **3 meses**.",
+        "v1_segundos":  0.9,
+        "v2":  "{\"tipo_cliente\": \"nuevo\", \"descuento_pct\": \"9\", \"envios_mensuales\": \"650\", \"plazo_meses\": \"3\", \"evidencia\": \"pedimos 9% por 3 meses para que se cambie a nosotros\"}",
+        "v2_segundos":  0.7,
+        "v2_diferencias":  [
+
+                           ]
+    }
+]
