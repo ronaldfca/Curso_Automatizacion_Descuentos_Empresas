@@ -1,11 +1,11 @@
-// Política de descuento para clientes nuevos (reglas/politica-descuentos.md, versión 3). Sin IA.
+// Política de descuento para clientes nuevos (reglas/politica-descuentos.md, versión 2). Sin IA.
 const PRECIO = 4000;
 const TRAMOS = [
   { desde: 2000, costo: 2600, topes: [16, 21, 26] },
   { desde: 500, costo: 2750, topes: [11, 17, 21] },
   { desde: 0, costo: 2900, topes: [7, 12, 17] },
 ];
-const PLAZO_MAXIMO = 12;
+const PLAZOS = [3, 6, 12];
 const NIVELES = ['aprueba analista', 'aprueba jefatura', 'aprueba gerencia', 'rechazar'];
 
 function aplicarPolitica(d) {
@@ -33,7 +33,7 @@ function aplicarPolitica(d) {
     const i = limites.findIndex((max) => valor <= max);
     return i === -1 ? 3 : i;
   };
-  const final = plazo > PLAZO_MAXIMO ? 3 : nivel(pct, tramo.topes);
+  const final = Math.max(nivel(pct, tramo.topes), nivel(plazo, PLAZOS));
   const precio = PRECIO * (1 - pct / 100);
   const margen = ((precio - tramo.costo) / precio * 100).toFixed(1);
   const costoMensual = Math.round(envios * PRECIO * pct / 100);

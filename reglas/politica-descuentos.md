@@ -1,6 +1,6 @@
 # Política de descuento para clientes nuevos
 
-versión: 3 · **Estado: propuesta, sin aprobar** · Debe aprobarla: gerencia comercial
+versión: 2 · **Estado: propuesta, sin aprobar** · Debe aprobarla: gerencia comercial
 
 > Precios, costos y márgenes son inventados para el ejercicio.
 
@@ -27,9 +27,9 @@ El nivel depende del margen que queda después del descuento: analista si es 22%
 | Menos de 500 | hasta 7% | hasta 12% | hasta 17% |
 | 500 a 1.999 | hasta 11% | hasta 17% | hasta 21% |
 | 2.000 o más | hasta 16% | hasta 21% | hasta 26% |
-| **Plazo máximo** | 12 meses | 12 meses | 12 meses |
+| **Plazo máximo** | 3 meses | 6 meses | 12 meses |
 
-El plazo máximo es el mismo en los tres niveles: quién aprueba depende solo del porcentaje. Sobre el tope de gerencia o sobre 12 meses: se rechaza.
+Se exige el nivel más alto entre el que pide el porcentaje y el que pide el plazo. Sobre el tope de gerencia o sobre 12 meses: se rechaza.
 
 ## Antes de aplicar la tabla
 
@@ -38,6 +38,6 @@ El plazo máximo es el mismo en los tres niveles: quién aprueba depende solo de
 
 ## Control después de aprobar
 
-El volumen es una promesa de un cliente que no tiene historia. Al segundo mes, y luego cada tres meses, se compara con el real; si cae en un tramo menor, el descuento baja al tope de ese tramo para el mismo nivel. Al terminar el plazo, el descuento vence; renovarlo es una solicitud nueva.
+El volumen es una promesa de un cliente que no tiene historia. Al segundo mes se compara con el real; si cae en un tramo menor, el descuento baja al tope de ese tramo para el mismo nivel. Al terminar el plazo, el descuento vence; renovarlo es una solicitud nueva.
 
 La misma regla está programada en `n8n/regla.js`. Si cambia esta política, cambia el código.
