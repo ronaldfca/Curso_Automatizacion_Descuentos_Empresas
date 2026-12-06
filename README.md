@@ -22,7 +22,7 @@ flowchart LR
 
 ## Cómo se evaluó
 
-10 correos inventados (8 difíciles), con la respuesta escrita antes por una persona. Umbral: 9 de 10 y ningún dato inventado.
+20 correos inventados (17 difíciles), con la respuesta escrita antes por una persona. Umbral: 18 de 20 y ningún dato inventado.
 
 **Resultado: [PENDIENTE]** (ver `eval/resultados.md`).
 

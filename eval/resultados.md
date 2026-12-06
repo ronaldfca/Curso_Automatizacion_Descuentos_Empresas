@@ -13,11 +13,11 @@ Estado: **[PENDIENTE]**. Todavía no se ha corrido.
 
 ## Umbral (fijado antes de medir)
 
-Al menos 9 de 10 casos correctos **y** ningún dato inventado.
+Al menos 18 de 20 casos correctos **y** ningún dato inventado.
 
 ## Resultado
 
 | Versión del prompt | Modelo | Fecha | Aciertos | Falló en | Por qué |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [PENDIENTE] | | / 10 | | |
-| 2 | [PENDIENTE] | | / 10 | | |
+| 1 | [PENDIENTE] | | / 20 | | |
+| 2 | [PENDIENTE] | | / 20 | | |
