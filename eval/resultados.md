@@ -1,0 +1,22 @@
+# Resultados de la prueba
+
+Estado: **[PENDIENTE]**. Todavía no se ha corrido.
+
+## Regla de etiquetado (fijada antes de correr la IA)
+
+- Descuento: el que se pide ahora, no el de la competencia ni uno ya corregido.
+- Volumen: envíos por mes; un total anual se divide por 12.
+- Plazo: en meses.
+- Dato ausente: «no se indica». Rango o contradicción: «ambiguo».
+- Un caso acierta solo si coinciden los cuatro campos: descuento, volumen, plazo y motivo.
+
+## Umbral (fijado antes de medir)
+
+Al menos 9 de 10 casos correctos **y** ningún dato inventado.
+
+## Resultado
+
+| Versión del prompt | Modelo | Fecha | Aciertos | Falló en | Por qué |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [PENDIENTE] | | / 10 | | |
+| 2 | [PENDIENTE] | | / 10 | | |
