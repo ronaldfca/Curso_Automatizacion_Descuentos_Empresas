@@ -1,8 +1,8 @@
-# Revisor de solicitudes de descuento con IA
+# Revisor de descuentos para clientes nuevos, con IA
 
-Un ejecutivo comercial pide un descuento por correo, en texto libre. Hoy una persona lo lee, busca el tope y responde: unos 20 minutos por solicitud, unas 20 al mes (**cerca de 7 horas**, estimado). Esta solución lee el correo, aplica la política y deja una sugerencia; **la decisión la toma una persona**.
+Un ejecutivo comercial pide un descuento para un cliente nuevo por correo, en texto libre. Hoy una persona lo lee, busca el tope y responde: unos 20 minutos por solicitud, unas 20 al mes (**cerca de 7 horas**, estimado). Esta solución lee el correo, aplica la política y deja una sugerencia; **la decisión la toma una persona** (analista, jefatura o gerencia, según el margen que quede).
 
-> Ejercicio de curso. Todos los correos, clientes y topes son inventados.
+> Ejercicio de curso. Todos los correos, clientes, precios, costos y topes son inventados.
 
 ## Cómo se conectan las piezas
 
@@ -34,7 +34,7 @@ La IA solo lee; los topes son una regla, para que se puedan auditar y cambiar si
 
 **En n8n**
 
-1. En *Data tables*, crea la tabla `solicitudes` con estas columnas de texto: `correo`, `descuento_pct`, `envios_mensuales`, `plazo_meses`, `motivo`, `evidencia`, `resultado`, `detalle`, `version_prompt`, `leido`.
+1. En *Data tables*, crea la tabla `solicitudes` con estas columnas de texto: `correo`, `tipo_cliente`, `descuento_pct`, `envios_mensuales`, `plazo_meses`, `evidencia`, `resultado`, `detalle`, `version_prompt`, `leido`.
 2. Importa `n8n/revisor-descuentos.json`.
 3. En el nodo *Modelo Gemini* elige tu clave; en *Guardar solicitud* elige la tabla.
 4. Ejecuta el formulario y pega el contenido de `eval/correos-para-n8n.txt`.

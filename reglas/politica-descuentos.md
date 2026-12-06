@@ -1,20 +1,43 @@
-# Política de descuentos (ficticia, para el ejercicio)
+# Política de descuento para clientes nuevos
 
-versión: 1 · Aprueba: jefatura comercial (rol ficticio)
+versión: 2 · **Estado: propuesta, sin aprobar** · Debe aprobarla: gerencia comercial
 
-| Envíos mensuales | Descuento máximo que puede aprobar el analista |
-| --- | --- |
-| Menos de 500 | 5% |
-| 500 a 1.999 | 10% |
-| 2.000 o más | 15% |
+> Precios, costos y márgenes son inventados para el ejercicio.
 
-Se aplica en este orden:
+## Alcance
 
-1. Si el motivo es compensar una falla de servicio, no es un descuento: **derivar a reclamos**.
-2. Si falta el porcentaje, el volumen o el plazo, o alguno es ambiguo: **devolver al ejecutivo**.
-3. Si el porcentaje supera el máximo o el plazo supera 6 meses: **requiere jefatura**.
-4. En otro caso: **dentro de política**.
+Cliente nuevo: el que todavía no despacha con nosotros. Los clientes actuales quedan fuera.
 
-El resultado es una sugerencia. Una persona aprueba o rechaza.
+## Supuestos
 
-La misma regla está programada en `n8n/regla.js`. Si cambia esta tabla, cambia el código.
+Precio de lista: $4.000 por envío. El costo por envío baja con el volumen.
+
+| Envíos mensuales | Costo por envío | Margen sin descuento |
+| --- | --- | --- |
+| Menos de 500 | $2.900 | 27,5% |
+| 500 a 1.999 | $2.750 | 31,3% |
+| 2.000 o más | $2.600 | 35,0% |
+
+## Quién aprueba
+
+El nivel depende del margen que queda después del descuento: analista si es 22% o más, jefatura si es 17% o más, gerencia si es 12% o más. Bajo 12% no se otorga. Los topes se redondean hacia abajo.
+
+| Envíos mensuales | Analista | Jefatura | Gerencia |
+| --- | --- | --- | --- |
+| Menos de 500 | hasta 7% | hasta 12% | hasta 17% |
+| 500 a 1.999 | hasta 11% | hasta 17% | hasta 21% |
+| 2.000 o más | hasta 16% | hasta 21% | hasta 26% |
+| **Plazo máximo** | 3 meses | 6 meses | 12 meses |
+
+Se exige el nivel más alto entre el que pide el porcentaje y el que pide el plazo. Sobre el tope de gerencia o sobre 12 meses: se rechaza.
+
+## Antes de aplicar la tabla
+
+1. Si es un cliente actual: **fuera de alcance**.
+2. Si no se sabe si es nuevo, o falta o es ambiguo el porcentaje, el volumen o el plazo: **devolver al ejecutivo**.
+
+## Control después de aprobar
+
+El volumen es una promesa de un cliente que no tiene historia. Al segundo mes se compara con el real; si cae en un tramo menor, el descuento baja al tope de ese tramo para el mismo nivel. Al terminar el plazo, el descuento vence; renovarlo es una solicitud nueva.
+
+La misma regla está programada en `n8n/regla.js`. Si cambia esta política, cambia el código.
