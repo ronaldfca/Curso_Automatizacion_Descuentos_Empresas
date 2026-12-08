@@ -20,7 +20,13 @@ La versión 1 también alcanza 18, pero responde en texto libre y la regla no pu
 - Las respuestas correctas las escribió una persona antes de correr la IA. En 7 celdas no había seguido la regla de etiquetado (vacías, rango, plazo en años, contradicción); se ajustaron a la regla antes de correr.
 - La versión 1 se revisó a mano por contenido: vale «entre 400 y 600» como ambiguo. La versión 2 se compara automáticamente.
 - Ningún caso se usó para ajustar el prompt.
-- Se corrió llamando directamente al modelo (`eval/evaluar.ps1`). El flujo de n8n todavía no se ha ejecutado.
+- Las tres corridas de la tabla se hicieron llamando directamente al modelo (`eval/evaluar.ps1`).
+
+## El flujo completo en n8n
+
+El 08-12-2026 se pegaron los 20 correos en el formulario y el flujo dejó 20 filas en la tabla `solicitudes`, sin errores, en 1 minuto 25 segundos. **Los cuatro campos coinciden en 20 de 20** y las sugerencias de la regla son las de la tabla de abajo. Es una sola corrida. Filas: `eval/ejecucion-n8n.csv`.
+
+![Ejecución del flujo en n8n](../docs/img/ejecucion-n8n.jpg)
 
 ## Qué decidió la regla con lo que leyó la IA (versión 2)
 

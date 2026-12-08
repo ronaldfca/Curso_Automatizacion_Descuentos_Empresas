@@ -1,0 +1,21 @@
+﻿id;tipo_cliente;descuento_pct;envios_mensuales;plazo_meses;resultado
+C01;nuevo;7;800;3;aprueba analista
+C02;nuevo;12;300;3;aprueba jefatura
+C03;no se indica;10;700;3;devolver al ejecutivo
+C04;nuevo;11;1500;4;aprueba jefatura
+C05;nuevo;19;1500;6;aprueba gerencia
+C06;actual;7;600;3;fuera de alcance
+C07;nuevo;5;ambiguo;2;devolver al ejecutivo
+C08;nuevo;no se indica;2500;12;devolver al ejecutivo
+C09;nuevo;10;900;3;aprueba analista
+C10;nuevo;25;200;12;rechazar
+C11;nuevo;16;2500;3;aprueba analista
+C12;nuevo;8;1000;no se indica;devolver al ejecutivo
+C13;nuevo;10;3000;3;aprueba analista
+C14;nuevo;15;1200;6;aprueba jefatura
+C15;actual;12;900;6;fuera de alcance
+C16;nuevo;9;700;18;rechazar
+C17;nuevo;7;ambiguo;3;devolver al ejecutivo
+C18;nuevo;6;400;2;aprueba analista
+C19;nuevo;11;1800;ambiguo;devolver al ejecutivo
+C20;nuevo;9;650;3;aprueba analista

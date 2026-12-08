@@ -24,7 +24,9 @@ flowchart LR
 
 20 correos inventados (17 difíciles), con la respuesta escrita antes por mi. Umbral: 18 de 20 y ningún dato inventado.
 
-**Resultado:** prompt simple, 18 de 20; prompt con reglas y formato fijo, **20 de 20** (19 de 20 al repetirlo). El simple falló en el volumen anual y en un volumen contradictorio. Son correos inventados: con correos reales es esperable menos. Detalle en `eval/resultados.md`; para repetirlo, `eval/evaluar.ps1`.
+**Resultado:** prompt simple, 18 de 20; prompt con reglas y formato fijo, **20 de 20** (19 de 20 al repetirlo). El simple falló en el volumen anual y en un volumen contradictorio. En el flujo de n8n (08-12-2026, una corrida) los 20 correos terminaron en la tabla con 20 de 20. Son correos inventados: con correos reales es esperable menos. Detalle en `eval/resultados.md`; para repetirlo, `eval/evaluar.ps1`.
+
+![Los 20 correos pasando por el flujo en n8n](docs/img/ejecucion-n8n.jpg)
 
 ## Decisiones
 
@@ -37,7 +39,7 @@ La IA solo lee; los topes son una regla, para que se puedan auditar y cambiar si
 1. En *Data tables*, crea la tabla `solicitudes` con estas columnas de texto: `correo`, `tipo_cliente`, `descuento_pct`, `envios_mensuales`, `plazo_meses`, `evidencia`, `resultado`, `detalle`, `version_prompt`, `leido`.
 2. Importa `n8n/revisor-descuentos.json`.
 3. En el nodo *Modelo Gemini* elige tu clave; en *Guardar solicitud* elige la tabla.
-4. Ejecuta el formulario y pega el contenido de `eval/correos-para-n8n.txt`.
+4. Pulsa *Execute workflow* y, en el formulario de prueba, pega el contenido de `eval/correos-para-n8n.txt`.
 
 **Sin n8n:** pega `prompts/extraer.md` en un chat nuevo con un correo y aplica la tabla de la política.
 
