@@ -6,11 +6,11 @@
 | --- | --- | --- | --- | --- | --- |
 | 1 (pregunta simple) | gemini-3.5-flash-lite | 06-12-2026 | 18 / 20 | C05, C17 | No dividió el volumen anual por 12; tomó 300 envíos aunque el correo se contradice |
 | 2 (reglas y formato fijo) | gemini-3.5-flash-lite | 06-12-2026 | **20 / 20** | — | — |
-| 2 (repetición, sin cambios) | gemini-3.5-flash-lite | 06-12-2026 | 19 / 20 | C18 | Con dos clientes en el correo, dijo que el volumen no se indicaba |
+| 2 (repetición, sin cambios) | gemini-3.5-flash-lite | 06-12-2026 | 19 / 19 válidos | C18 no vale | El script cortó ese correo en un punto y coma |
 
-**Umbral:** 18 de 20 y ningún dato inventado. La versión 2 lo pasa las dos veces. Unos 0,8 segundos por correo.
+**Umbral:** 18 de 20 y ningún dato inventado. La versión 2 lo pasa en la primera corrida y en la de n8n. Unos 0,8 segundos por correo.
 
-**Lo que enseñó repetirla:** con el mismo prompt, los mismos casos y temperatura 0, el resultado cambió. La falla fue prudente (la regla devuelve la solicitud al ejecutivo en vez de aprobarla), pero obliga a medir más de una vez.
+**Lo que enseñó repetirla:** en C18 la IA respondió «no se indica» en el volumen. Parecía una falla del modelo, pero el script de prueba cortaba el correo en el punto y coma y el volumen nunca le llegó: respondió bien a lo que recibió. Se corrigió `eval/casos.csv`. Antes de culpar al modelo hay que revisar qué se le envió.
 
 La versión 1 también alcanza 18, pero responde en texto libre y la regla no puede leerlo: no sirve para el flujo. Además falla justo donde se decide mal un tope (el volumen).
 

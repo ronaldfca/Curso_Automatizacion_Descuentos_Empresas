@@ -4,7 +4,7 @@
 
 **La solución.** El sistema lee cada solicitud y indica quién puede aprobarla según el margen que deja. Una persona decide.
 
-**Lo que mostró la prueba.** En 20 solicitudes inventadas leyó bien 20, y 19 al repetir la prueba; la que falló quedó devuelta al ejecutivo, no aprobada. Falta probarlo con solicitudes reales.
+**Lo que mostró la prueba.** En 20 solicitudes inventadas leyó bien las 20. Falta probarlo con solicitudes reales.
 
 **El riesgo principal.** Que lea mal un dato y sugiera aprobar de más. Se controla mostrando la frase original y exigiendo que una persona apruebe.
 

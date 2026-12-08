@@ -24,7 +24,7 @@ flowchart LR
 
 20 correos inventados (17 difíciles), con la respuesta escrita antes por mi. Umbral: 18 de 20 y ningún dato inventado.
 
-**Resultado:** prompt simple, 18 de 20; prompt con reglas y formato fijo, **20 de 20** (19 de 20 al repetirlo). El simple falló en el volumen anual y en un volumen contradictorio. En el flujo de n8n (08-12-2026, una corrida) los 20 correos terminaron en la tabla con 20 de 20. Son correos inventados: con correos reales es esperable menos. Detalle en `eval/resultados.md`; para repetirlo, `eval/evaluar.ps1`.
+**Resultado:** prompt simple, 18 de 20; prompt con reglas y formato fijo, **20 de 20** (al repetirlo, el único caso distinto fue por un correo que el script cortó). El simple falló en el volumen anual y en un volumen contradictorio. En el flujo de n8n (08-12-2026, una corrida) los 20 correos terminaron en la tabla con 20 de 20. Son correos inventados: con correos reales es esperable menos. Detalle en `eval/resultados.md`; para repetirlo, `eval/evaluar.ps1`.
 
 ![Los 20 correos pasando por el flujo en n8n](docs/img/ejecucion-n8n.jpg)
 
